@@ -1,9 +1,3 @@
-# Better Voxy Wiki — All Pages
-
-This is a combined review/copy document. For a native GitHub Wiki, upload each page as its own Markdown file. Keep `_Sidebar.md` and `_Footer.md` at the Wiki repository root.
-
----
-
 <!-- FILE: Chunksmith-Guide.md -->
 
 # Chunksmith Guide
